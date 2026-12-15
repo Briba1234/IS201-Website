@@ -11,7 +11,7 @@ h1 {
     font-size: 42px;
     text-align: center;
     background-image: linear-gradient(#0005, #0005),
-                      url('../assets/img/sanrio.jpg');
+                      url('sanrio.jpg')
     background-size: cover;
     background-position: center;
     color: white;
