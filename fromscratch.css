@@ -66,3 +66,21 @@ iframe {
     margin: 20px auto;
     border: none;
 }
+
+body > h2 {
+    text-align: center;
+    padding: 0 20px;
+    margin-top: 40px;
+}
+
+.tableauPlaceholder {
+    width: 95% !important;
+    max-width: 1366px;
+    margin: 30px auto;
+    overflow-x: auto;
+}
+
+.tableauPlaceholder iframe {
+    max-width: 100% !important;
+}
+
